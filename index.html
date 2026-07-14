@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Event Registration Site</title>
+  </head>
+  <body>
+    <header>
+      <h1>Campus Event Registration Site</h1>
+      <p>Welcome to the <strong>Campus Event Registration Site</strong>! Where Talent Meets Opportunity</p>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#register">Registration</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="about">
+        <h2>About the Festival</h2>
+        <p>Join the Student Festival to explore exciting events, discover new talents, compete with friends, and enjoy a memorable college experience.</p>
+      </section>
+      <section class="events">
+        <h2>Festival Events</h2>
+        <article>
+          <h3>Event:1 Coding Challenge</h3>
+          <img src="https://education.github.com/assets/global_campus/global-campus-event-1-ad6a458a162232d303e82f0dbdd92c1c3c022654f969311bb3d7632c6b9cd584.jpg"style="width: 30vw"height:40vh alt="coding image" />
+          <p>Test your programming skills by solving real-world coding problems.</p>
+        </article>
+        <article>
+          <h3>Event:2 Typing Competition</h3>
+          <img src="images/image.png" style="width: 30vw" height:40vh alt="Typing image" />
+          <p>Test your typing speed and accuracy by completing a typing challenge within the given time.</p>
+        </article>
+        <article>
+          <h3>Event:3 Quiz Competition</h3>
+          <img src="https://t4.ftcdn.net/jpg/13/83/36/11/240_F_1383361184_0BWJdJwf5bZZoxEJwb9Jzrf1She52zI1.jpg"style="width: 30vw"height:40vh alt="Quiz image" />
+          <p><p>Test your knowledge across various subjects, improve your critical thinking, and compete with fellow students for exciting prizes.</p></p>
+        </article>
+      </section>
+      <section classname="registeration-form">
+        <h2>Register for the Event</h2>
+        <form>
+          <fieldset>
+            <legend>Event Registration Form</legend>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="phone">Phone Number:</label>
+            <input type="tell" id="phone" name="phone" pattern="[0-9]{10}" required />
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="18" max="55" />
+
+            <label for="email"> enter your email</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="event">Event:</label>
+            <select id="event" name="event">
+              <option value="coding challenge"></option>
+              <option value="Typing Competition"></option>
+            </select>
+
+            <input type="radio" id="veg" name="meal" value="Vegetarian"required />
+            <label for="veg">Vegetarian</label>
+
+            <input type="radio" id="nonveg" name="meal" value="Non-Vegetarian"/>
+            <label for="nonveg">Non-Vegetarian</label>
+
+            <button type="submit">Register</button>
+          </fieldset>
+        </form>
+        <form>
+          <fieldset>
+            <legend>Contact Us</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">enter your email:</label>
+            <input type="email" id="email" name="email" pattern="@" required />
+
+            <label for="subject">subject</label>
+            <input type="text" id="subject" />
+
+            <button type="submit">Register</button>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <a href="#about">About</a><br>
+      <a href="#events">Events</a><br> 
+      <a href="#register">Registration</a><br>
+      <a href="#contact">Contact</a>
+      <a href="#copyright">©camp event registration2008</a>
+    </footer>
+  </body>
+</html>
